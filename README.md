@@ -4,6 +4,12 @@
 
 一个纯 HTML / CSS / JavaScript 的单页个人资料网站：米白纸感底色、钴蓝强调色、荧光绿与珊瑚色点缀，用代码编辑器、便利贴、打孔纸和编辑式长文排版，呈现一位**持续学习、重视手艺的 freelance software engineer**。
 
+## 已发布 · 公开 HTTPS 地址
+
+**<https://linzhanji02-commits.github.io/>**
+
+已通过 GitHub Pages 正式发布，桌面与手机均可直接访问。托管源码位于 [linzhanji02-commits/linzhanji02-commits.github.io](https://github.com/linzhanji02-commits/linzhanji02-commits.github.io)。报名表的「个人网站」一栏可以直接填写上面的 HTTPS 地址。
+
 ![桌面端首页预览](previews/desktop.png)
 
 ![手机端首页预览](previews/mobile.png)
@@ -120,6 +126,8 @@ projects: [
 `Draft preview` 浮条和橙色高亮用于防止半成品被误分享。只要任一 `data-profile` 字段留空、仍是 `[方括号占位]`，或邮箱为空、格式无效、属于 `example.com` / `example.org` / `example.net`，页面就会保留草稿提示；无效邮箱还会把按钮设回不可点击。当前四项资料和邮箱都有效，所以草稿提示隐藏、Gmail 按钮可用。
 
 ## 上线发布
+
+当前版本已经发布在上述 GitHub Pages 地址。以后修改 `profile.js` 并提交到仓库的 `main` 分支，Pages 会自动更新。也可以使用其他托管方式：
 
 整个文件夹都是静态站点，任选一种方式：
 
